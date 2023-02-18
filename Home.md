@@ -1,1 +1,1 @@
-Welcome to the 1.12.2mysticsmonstrosityWIKI wiki!
+THIS WIKI IS IN DEVELOPMENT SO DOESN'T WORK NOW
