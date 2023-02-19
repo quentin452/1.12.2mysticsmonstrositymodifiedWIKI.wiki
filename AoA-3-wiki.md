@@ -1,1 +1,1 @@
-THIS WIKI IS IN DEVELOPMENT SO DOESN'T WORK NOW
+How to get infusions stone in my modpacks?
