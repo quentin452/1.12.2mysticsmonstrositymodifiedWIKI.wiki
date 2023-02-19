@@ -1,1 +1,1 @@
-Welcome to the 1.12.2mysticsmonstrosityWIKI wiki!
+# Welcome to the 1.12.2mysticsmonstrosityWIKI wiki!
