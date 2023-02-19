@@ -1,6 +1,6 @@
 # **INFUSIONS STONES**
 
--You can get it by killing AoA3 bosses
+-You can get infusions stones by killing AoA3 bosses
 
 bane give you : blooming infusion stone
 
