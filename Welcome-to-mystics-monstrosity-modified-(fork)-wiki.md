@@ -1,0 +1,1 @@
+To download the modpack : https://www.curseforge.com/minecraft/modpacks/mystics-monstrosity-v6-0-modified-fork/files
