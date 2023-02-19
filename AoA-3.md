@@ -1,4 +1,4 @@
-# **How to get infusions stone in my modpacks?**
+# **INFUSIONS STONES**
 
 -You can get it by killing AoA3 bosses
 
