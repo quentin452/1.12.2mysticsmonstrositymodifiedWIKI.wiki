@@ -3,6 +3,6 @@
 * Dynamic light is disabled(due to player bug)
 * torch duration is disabled
 
-## Scape and run parasite
+## Chocolate quest repoured
 
-* Biome infection is disabled
+* some dungeons disabled due to this bug : https://github.com/quentin452/privates-minecraft-modpack/issues/429
